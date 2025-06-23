@@ -1,6 +1,5 @@
 These are the logs of functional tests in June 2025. 
 
-Done by Julia Empey [jempey@uwaterloo.ca]
 
 ### Spring 2025 Goals 
 1. Assess the status and get the system back to a basic working state.
