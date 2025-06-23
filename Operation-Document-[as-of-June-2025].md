@@ -1,4 +1,7 @@
-## Basic Operation Steps Notes 
+_**Note:** Need for a PC operator system._
 
-### Software 
-Note: 
+### Software Setup
+_**Note:** EasyMotion Studio has been updated to EasyMotion Studio II_
+
+
+
